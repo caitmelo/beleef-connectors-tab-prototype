@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beleef Admin</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="fonts/dmsans.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Top bar, copied from Beleef Admin layout -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="icon-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="sidebar">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <div class="logo-wrap"><img src="img/beleef-logo.png" alt="Beleef" class="logo"></div>
+    <div class="avatar" aria-hidden="true"></div>
+  </div>
+</header>
+
+<!-- Sidebar drawer -->
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+  <div class="sidebar-close-row"><button class="icon-btn" id="sidebarClose" aria-label="Close menu">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+  </button></div>
+  <div class="sidebar-search-wrap">
+    <div class="sidebar-search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#818791" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+      <input type="text" id="sidebarSearch" placeholder="Search..." aria-label="Search menu">
+    </div>
+  </div>
+  <nav class="sidebar-nav" id="sidebarNav"></nav>
+</aside>
+<div class="backdrop" id="backdrop" hidden></div>
+
+<main class="container">
+  <div class="proto-banner">Prototype of a new Connectors tab. Not live in Beleef Admin. Changes you make here are saved in this browser only.</div>
+
+  <div class="page-head">
+    <div>
+      <h1>Connectors</h1>
+      <p class="page-sub">Third parties integrated into or engaged through the Beleef platform. Gifting details can be added for each one.</p>
+    </div>
+    <div class="page-actions">
+      <button class="btn btn-outline" id="exportBtn">Export CSV</button>
+      <button class="btn btn-black" id="addBtn">Add connector</button>
+    </div>
+  </div>
+
+  <div class="stats" id="stats"></div>
+
+  <section class="panel">
+    <h2 class="panel-title">Filters</h2>
+    <div class="filters">
+      <label class="field">
+        <span class="field-label">Search</span>
+        <input type="search" id="searchInput" class="form-input" placeholder="Name, what they do, office, contact">
+      </label>
+      <label class="field">
+        <span class="field-label">Category</span>
+        <select id="categoryFilter" class="form-input"></select>
+      </label>
+      <label class="field">
+        <span class="field-label">Status</span>
+        <select id="statusFilter" class="form-input">
+          <option value="">All statuses</option>
+          <option value="Active">Active</option>
+          <option value="Inactive">Inactive</option>
+          <option value="none">Not stated</option>
+        </select>
+      </label>
+      <label class="field">
+        <span class="field-label">Gifting details</span>
+        <select id="giftFilter" class="form-input">
+          <option value="">All</option>
+          <option value="has">Has gifting details</option>
+          <option value="none">No gifting details</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <section class="panel list-panel">
+    <div class="list-head">
+      <div class="tabs" role="tablist">
+        <button class="tab active" id="tabAll" role="tab" aria-selected="true">All connectors</button>
+        <button class="tab" id="tabGift" role="tab" aria-selected="false">Gift list <span class="tab-count" id="giftCount">0</span></button>
+      </div>
+      <div class="list-tools">
+        <span class="result-count" id="resultCount"></span>
+        <button class="link-btn" id="clearSelBtn" hidden>Clear selection</button>
+      </div>
+    </div>
+
+    <div class="table-wrap" id="tableWrap">
+      <table class="tbl" id="table">
+        <thead id="thead"></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <div class="cards" id="cards"></div>
+    <p class="empty" id="empty" hidden>No connectors match these filters.</p>
+  </section>
+</main>
+
+<!-- Detail / edit modal -->
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h2 id="modalTitle">Connector</h2>
+      <button class="icon-btn" id="modalClose" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <form id="connectorForm" class="modal-body" novalidate></form>
+    <div class="modal-foot">
+      <button type="button" class="btn btn-outline" id="cancelBtn">Cancel</button>
+      <button type="submit" form="connectorForm" class="btn btn-black" id="saveBtn">Save</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
