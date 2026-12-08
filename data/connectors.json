@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-08",
   "categories": [
     "Photography",
@@ -15,32 +15,6 @@
     "Other"
   ],
   "connectors": [
-    {
-      "id": "c01",
-      "name": "Hello Melo Pty Ltd",
-      "category": "Photography",
-      "whatTheyDo": "Photography, floorplans, video, auctioneers (Melo products); also contractor users",
-      "offices": "Ausrealty, Stone Parramatta",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Products",
-      "notes": "Building and pest product via The Inspection Nest",
-      "source": {
-        "name": "Hello Melo Pty Ltd",
-        "whatTheyDo": "Photography, floorplans, video, auctioneers (Melo products); also contractor users",
-        "category": "photography",
-        "whereFound": "/contractor-company (Contractor Company list); /products",
-        "notes": "Active. Products for Ausrealty & Stone Parramatta; Building & Pest product via The Inspection Nest"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "Hello Melo Pty Ltd, 166 Belmore Road, Riverwood NSW 2210",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
     {
       "id": "c02",
       "name": "Core Studios",
@@ -82,84 +56,6 @@
         "category": "photography",
         "whereFound": "/contractor-company (Contractor Company list); /products; /packages",
         "notes": "Active; Stone Real Estate Wyong & Tumbi Umbi"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c06",
-      "name": "KD Media Corp Pty Ltd",
-      "category": "Photography",
-      "whatTheyDo": "Photography, video, floorplans, virtual staging",
-      "offices": "Tag RE South Wentworthville",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Products",
-      "notes": "Separate KD Media entry is Inactive",
-      "source": {
-        "name": "KD Media Corp Pty Ltd",
-        "whatTheyDo": "Photography, video, floorplans, virtual staging",
-        "category": "photography",
-        "whereFound": "/contractor-company (Contractor Company list); /products",
-        "notes": "Active; Tag RE: South Wentworthville. Separate \"KD Media\" entry is Inactive"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c07",
-      "name": "KD Media",
-      "category": "Photography",
-      "whatTheyDo": "Earlier KD Media contractor entry",
-      "offices": "",
-      "status": "Inactive",
-      "usedIn": "Contractor Company list",
-      "notes": "Earlier KD Media contractor entry",
-      "source": {
-        "name": "KD Media",
-        "whatTheyDo": "Earlier KD Media contractor entry",
-        "category": "photography",
-        "whereFound": "/contractor-company (Contractor Company list)",
-        "notes": "Inactive"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c08",
-      "name": "TS / TS Studios",
-      "category": "Photography",
-      "whatTheyDo": "Photography, floorplans, virtual styling",
-      "offices": "Stone Real Estate Parramatta and all offices",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Products",
-      "notes": "TS and TS Studios entries",
-      "source": {
-        "name": "TS / TS Studios",
-        "whatTheyDo": "Photography, floorplans, virtual styling",
-        "category": "photography",
-        "whereFound": "/contractor-company (Contractor Company list); /products",
-        "notes": "Active; Stone Real Estate Parramatta & all offices (\"TS\" and \"TS Studios\" entries)"
       },
       "gift": {
         "contactPerson": "",
@@ -238,84 +134,6 @@
         "category": "gifts",
         "whereFound": "/contractor-company (Contractor Company list); /products (Fruit Box); /contractorJobs",
         "notes": "Active; all offices. This is the \"The Fruit Box\" example; ~80 overdue Fruit Box jobs shown"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c17",
-      "name": "Property Point",
-      "category": "Other",
-      "whatTheyDo": "Building & pest and strata reports",
-      "offices": "Stone Parramatta, Northmead, Ermington",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Products, Services List",
-      "notes": "",
-      "source": {
-        "name": "Property Point",
-        "whatTheyDo": "Building & pest and strata reports",
-        "category": "other",
-        "whereFound": "/contractor-company (Contractor Company list); /products; /services-list",
-        "notes": "Active; Stone Parramatta, Northmead, Ermington"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "Property Point, 13/175 Lower Gibbes Street, Roseville NSW 2069",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c18",
-      "name": "The property Styling Collective",
-      "category": "Other",
-      "whatTheyDo": "Contractor entry (styling)",
-      "offices": "",
-      "status": "Inactive",
-      "usedIn": "Contractor Company list",
-      "notes": "Contractor entry (styling)",
-      "source": {
-        "name": "The property Styling Collective",
-        "whatTheyDo": "Contractor entry (styling)",
-        "category": "other",
-        "whereFound": "/contractor-company (Contractor Company list)",
-        "notes": "Inactive"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c19",
-      "name": "Rod Stef",
-      "category": "Other",
-      "whatTheyDo": "Contractor entry (individual)",
-      "offices": "",
-      "status": "Active",
-      "usedIn": "Contractor Company list",
-      "notes": "Individual, purpose not shown",
-      "source": {
-        "name": "Rod Stef",
-        "whatTheyDo": "Contractor entry (individual)",
-        "category": "other",
-        "whereFound": "/contractor-company (Contractor Company list)",
-        "notes": "Active; purpose not shown"
       },
       "gift": {
         "contactPerson": "",
@@ -426,110 +244,6 @@
         "email": "",
         "phone": "",
         "postalAddress": "Cooley, Level 1/29-33 Bay St, Double Bay NSW 2028",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c42",
-      "name": "Michael Garofolo",
-      "category": "Auctioneer",
-      "whatTheyDo": "Auctioneer",
-      "offices": "",
-      "status": "",
-      "usedIn": "Products (Auctioneer category)",
-      "notes": "Under Hello Melo contractor company",
-      "source": {
-        "name": "Michael Garofolo",
-        "whatTheyDo": "Auctioneer",
-        "category": "auctioneer",
-        "whereFound": "/products (Auctioneer category)",
-        "notes": "Under Hello Melo contractor company"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "Cooley, Level 1/29-33 Bay St, Double Bay NSW 2028",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c43",
-      "name": "Stu Benson",
-      "category": "Auctioneer",
-      "whatTheyDo": "Auctioneer",
-      "offices": "",
-      "status": "",
-      "usedIn": "Products (Auctioneer category)",
-      "notes": "Company: Bensons Auctions. Under Hello Melo contractor company",
-      "source": {
-        "name": "Stu Benson",
-        "whatTheyDo": "Auctioneer",
-        "category": "auctioneer",
-        "whereFound": "/products (Auctioneer category)",
-        "notes": "Company: Bensons Auctions. Under Hello Melo contractor company"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "Benson Auctions, PO Box 558, Castle Hill NSW 1765",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c44",
-      "name": "Chris Scerri",
-      "category": "Auctioneer",
-      "whatTheyDo": "Auctioneer",
-      "offices": "",
-      "status": "",
-      "usedIn": "Products (Auctioneer category)",
-      "notes": "Company: Scerri Auctions. Under Hello Melo contractor company",
-      "source": {
-        "name": "Chris Scerri",
-        "whatTheyDo": "Auctioneer",
-        "category": "auctioneer",
-        "whereFound": "/products (Auctioneer category)",
-        "notes": "Company: Scerri Auctions. Under Hello Melo contractor company"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "Scerri Auctions, Suite 446 Shop 13/2a Vicar St, Coogee NSW 2034",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c45",
-      "name": "Narz Sayed",
-      "category": "Auctioneer",
-      "whatTheyDo": "Auctioneer",
-      "offices": "",
-      "status": "",
-      "usedIn": "Products (Auctioneer category)",
-      "notes": "Under Hello Melo contractor company",
-      "source": {
-        "name": "Narz Sayed",
-        "whatTheyDo": "Auctioneer",
-        "category": "auctioneer",
-        "whereFound": "/products (Auctioneer category)",
-        "notes": "Under Hello Melo contractor company"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "Ausrealty Padstow office, 7 Padstow Parade, Padstow NSW 2211",
         "giftNotes": "",
         "lastGiftDate": "",
         "lastGiftWhat": ""
