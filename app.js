@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  var STORE_KEY = "beleefConnectorsPrototype.v3";
+  var STORE_KEY = "beleefConnectorsPrototype.v4";
   var GIFT_FIELDS = [
     ["contactPerson", "Addressed to / contact person"],
     ["email", "Email"],

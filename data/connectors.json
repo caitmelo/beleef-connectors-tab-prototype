@@ -61,7 +61,7 @@
         "contactPerson": "",
         "email": "",
         "phone": "",
-        "postalAddress": "",
+        "postalAddress": "Captured Media, Unit 10/2 Fleet Close, Tuggerah NSW 2259",
         "giftNotes": "",
         "lastGiftDate": "",
         "lastGiftWhat": ""
@@ -269,7 +269,7 @@
         "contactPerson": "",
         "email": "",
         "phone": "",
-        "postalAddress": "",
+        "postalAddress": "Campaign Flow, Suite 503, Level 5/110 Pacific Highway, North Sydney NSW 2060",
         "giftNotes": "",
         "lastGiftDate": "",
         "lastGiftWhat": ""
@@ -329,7 +329,7 @@
     },
     {
       "id": "c39",
-      "name": "Seth",
+      "name": "Seth Watts",
       "category": "Other",
       "whatTheyDo": "",
       "offices": "",
@@ -344,10 +344,10 @@
         "notes": "Role not given; not checked in Admin"
       },
       "gift": {
-        "contactPerson": "",
+        "contactPerson": "Seth Watts",
         "email": "",
         "phone": "",
-        "postalAddress": "",
+        "postalAddress": "Seth Watts, 20-40 Meagher Street, Chippendale NSW 2008",
         "giftNotes": "",
         "lastGiftDate": "",
         "lastGiftWhat": ""
