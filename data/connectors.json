@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-08",
   "categories": [
     "Photography",
@@ -11,6 +11,7 @@
     "AML and compliance",
     "Software and integration",
     "Agency",
+    "Auctioneer",
     "Other"
   ],
   "connectors": [
@@ -81,58 +82,6 @@
         "category": "photography",
         "whereFound": "/contractor-company (Contractor Company list); /products; /packages",
         "notes": "Active; Stone Real Estate Wyong & Tumbi Umbi"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c04",
-      "name": "InReal Media PTY LTD",
-      "category": "Photography",
-      "whatTheyDo": "Photography, aerial, floorplans",
-      "offices": "All offices",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Products, Packages",
-      "notes": "",
-      "source": {
-        "name": "InReal Media PTY LTD",
-        "whatTheyDo": "Photography, aerial, floorplans",
-        "category": "photography",
-        "whereFound": "/contractor-company (Contractor Company list); /products; /packages",
-        "notes": "Active; all offices"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c05",
-      "name": "Jason Romeo",
-      "category": "Photography",
-      "whatTheyDo": "Architectural photography/aerial (individual)",
-      "offices": "All offices",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Products, Packages",
-      "notes": "Individual",
-      "source": {
-        "name": "Jason Romeo",
-        "whatTheyDo": "Architectural photography/aerial (individual)",
-        "category": "photography",
-        "whereFound": "/contractor-company (Contractor Company list); /products; /packages",
-        "notes": "Active; all offices"
       },
       "gift": {
         "contactPerson": "",
@@ -223,110 +172,6 @@
       }
     },
     {
-      "id": "c09",
-      "name": "Anthony Ly",
-      "category": "Photography",
-      "whatTheyDo": "Photography + virtual furnishing, floorplan (individual)",
-      "offices": "All offices",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Products",
-      "notes": "Individual",
-      "source": {
-        "name": "Anthony Ly",
-        "whatTheyDo": "Photography + virtual furnishing, floorplan (individual)",
-        "category": "photography",
-        "whereFound": "/contractor-company (Contractor Company list); /products",
-        "notes": "Active; all offices"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c10",
-      "name": "Also Known As Photography",
-      "category": "Photography",
-      "whatTheyDo": "Photography, drone, floorplans, virtual furniture",
-      "offices": "All offices",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Products",
-      "notes": "",
-      "source": {
-        "name": "Also Known As Photography",
-        "whatTheyDo": "Photography, drone, floorplans, virtual furniture",
-        "category": "photography",
-        "whereFound": "/contractor-company (Contractor Company list); /products",
-        "notes": "Active; all offices"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c11",
-      "name": "Open2view, Rick Palmer",
-      "category": "Photography",
-      "whatTheyDo": "Contractor entry (email signsnsw@open2view.com)",
-      "offices": "",
-      "status": "Inactive",
-      "usedIn": "Contractor Company list",
-      "notes": "Contractor entry, email signsnsw@open2view.com",
-      "source": {
-        "name": "Open2view – Rick Palmer",
-        "whatTheyDo": "Contractor entry (email signsnsw@open2view.com)",
-        "category": "photography",
-        "whereFound": "/contractor-company (Contractor Company list)",
-        "notes": "Inactive"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c12",
-      "name": "Beleef Editing",
-      "category": "Editing",
-      "whatTheyDo": "Editing team (contractor users, Vietnam numbers), Beleef named company",
-      "offices": "",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Contractors",
-      "notes": "Appears to be in house or offshore editing team",
-      "source": {
-        "name": "Beleef Editing",
-        "whatTheyDo": "Editing team (contractor users, Vietnam numbers) - Beleef-named company",
-        "category": "editing",
-        "whereFound": "/contractor-company (Contractor Company list); /contractors",
-        "notes": "Active; appears to be in-house/offshore editing team"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
       "id": "c13",
       "name": "Sprint Solutions Australia Pty Ltd",
       "category": "Signboards",
@@ -341,32 +186,6 @@
         "category": "signboards",
         "whereFound": "/contractor-company (Contractor Company list); /products",
         "notes": "Active; Ausrealty, Stone, Tag RE offices. Also print"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c14",
-      "name": "SolarSigns Australia Pty Limited T/A VFX Print Group",
-      "category": "Signboards",
-      "whatTheyDo": "Signboards, brochures, mailcards",
-      "offices": "Manor Real Estate",
-      "status": "Active",
-      "usedIn": "Contractor Company list, Products",
-      "notes": "",
-      "source": {
-        "name": "SolarSigns Australia Pty Limited T/A VFX Print Group",
-        "whatTheyDo": "Signboards, brochures, mailcards",
-        "category": "signboards",
-        "whereFound": "/contractor-company (Contractor Company list); /products",
-        "notes": "Active; Manor Real Estate"
       },
       "gift": {
         "contactPerson": "",
@@ -561,110 +380,6 @@
       }
     },
     {
-      "id": "c22",
-      "name": "Real Commercial",
-      "category": "Portal",
-      "whatTheyDo": "Commercial property portal",
-      "offices": "",
-      "status": "",
-      "usedIn": "Products (Real Commercial)",
-      "notes": "$1499",
-      "source": {
-        "name": "Real Commercial",
-        "whatTheyDo": "Commercial property portal",
-        "category": "portal",
-        "whereFound": "/products (Real Commercial)",
-        "notes": "$1499"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c23",
-      "name": "I.M Group Pty Ltd domain.com.au (API)",
-      "category": "Portal",
-      "whatTheyDo": "Domain API build for I.M Group",
-      "offices": "Edmondson Park, Glenmore Park, Campbelltown",
-      "status": "",
-      "usedIn": "Products",
-      "notes": "I.M Group also a licensee company",
-      "source": {
-        "name": "I.M Group Pty Ltd domain.com.au (API)",
-        "whatTheyDo": "Domain API build for I.M Group",
-        "category": "portal",
-        "whereFound": "/products",
-        "notes": "Edmondson Park, Glenmore Park, Campbelltown. I.M Group also a licensee company"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c24",
-      "name": "Land Title (registry search)",
-      "category": "AML and compliance",
-      "whatTheyDo": "Land title registry searches billed per search",
-      "offices": "Ausrealty and Stone",
-      "status": "",
-      "usedIn": "Registry Search Usage",
-      "notes": "13 searches, $234 total. Provider name not shown",
-      "source": {
-        "name": "Land Title (registry search)",
-        "whatTheyDo": "Land title registry searches billed per search",
-        "category": "AML/compliance",
-        "whereFound": "/registry-search-usage",
-        "notes": "13 searches, $234 total; Ausrealty & Stone. Provider name not shown"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c25",
-      "name": "ASIC (registry search)",
-      "category": "AML and compliance",
-      "whatTheyDo": "ASIC searches",
-      "offices": "",
-      "status": "",
-      "usedIn": "Registry Search Usage",
-      "notes": "Listed in breakdown, 0 used",
-      "source": {
-        "name": "ASIC (registry search)",
-        "whatTheyDo": "ASIC searches",
-        "category": "AML/compliance",
-        "whereFound": "/registry-search-usage",
-        "notes": "Listed in breakdown, 0 used"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
       "id": "c26",
       "name": "AML provider (name not shown)",
       "category": "AML and compliance",
@@ -691,174 +406,44 @@
       }
     },
     {
-      "id": "c27",
-      "name": "Twilio",
-      "category": "Software and integration",
-      "whatTheyDo": "SMS provider",
-      "offices": "",
-      "status": "",
-      "usedIn": "SMS Logs (Provider filter)",
-      "notes": "",
-      "source": {
-        "name": "Twilio",
-        "whatTheyDo": "SMS provider",
-        "category": "software/integration",
-        "whereFound": "/sms-logs (Provider filter)",
-        "notes": ""
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c28",
-      "name": "IntelliSMS",
-      "category": "Software and integration",
-      "whatTheyDo": "SMS provider",
-      "offices": "",
-      "status": "",
-      "usedIn": "SMS Logs (Provider filter)",
-      "notes": "",
-      "source": {
-        "name": "IntelliSMS",
-        "whatTheyDo": "SMS provider",
-        "category": "software/integration",
-        "whereFound": "/sms-logs (Provider filter)",
-        "notes": ""
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c29",
-      "name": "SendGrid",
-      "category": "Software and integration",
-      "whatTheyDo": "Email delivery provider",
-      "offices": "",
-      "status": "",
-      "usedIn": "Email Logs (VIA column)",
-      "notes": "",
-      "source": {
-        "name": "SendGrid",
-        "whatTheyDo": "Email delivery provider",
-        "category": "software/integration",
-        "whereFound": "/email-logs (VIA column)",
-        "notes": ""
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c30",
-      "name": "Gmail",
-      "category": "Software and integration",
-      "whatTheyDo": "Email sending provider (agent mailboxes, eSign)",
-      "offices": "",
-      "status": "",
-      "usedIn": "Email Logs (VIA column)",
-      "notes": "",
-      "source": {
-        "name": "Gmail",
-        "whatTheyDo": "Email sending provider (agent mailboxes, eSign)",
-        "category": "software/integration",
-        "whereFound": "/email-logs (VIA column)",
-        "notes": ""
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c31",
-      "name": "Google Gemini",
-      "category": "Software and integration",
-      "whatTheyDo": "AI models (chat, photo edit, classification, text gen)",
-      "offices": "",
-      "status": "",
-      "usedIn": "AI Usage and Cost logs",
-      "notes": "Est. cost $26,966 USD. Only provider listed",
-      "source": {
-        "name": "Google Gemini",
-        "whatTheyDo": "AI models (chat, photo edit, classification, text gen)",
-        "category": "software/integration",
-        "whereFound": "/ai-usage-logs",
-        "notes": "Est. cost $26,966 USD; only provider listed"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
-      "id": "c32",
-      "name": "Calendly",
-      "category": "Software and integration",
-      "whatTheyDo": "Booking for shop products (headshots, videos)",
-      "offices": "",
-      "status": "",
-      "usedIn": "Shop, Products (Calendly category)",
-      "notes": "",
-      "source": {
-        "name": "Calendly",
-        "whatTheyDo": "Booking for shop products (headshots, videos)",
-        "category": "software/integration",
-        "whereFound": "/shop; /products (Calendly category)",
-        "notes": ""
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
       "id": "c33",
-      "name": "Cooley / Bensons Auctions / Scerri Auctions / Andrew Cooley / Michael Garofolo / Stu Benson / Chris Scerri / Narz Sayed",
-      "category": "Other",
-      "whatTheyDo": "Auctioneers",
+      "name": "Andrew Cooley",
+      "category": "Auctioneer",
+      "whatTheyDo": "Auctioneer",
+      "offices": "",
+      "status": "",
+      "usedIn": "Products (Auctioneer category)",
+      "notes": "Company: Cooley. Under Hello Melo contractor company",
+      "source": {
+        "name": "Andrew Cooley",
+        "whatTheyDo": "Auctioneer",
+        "category": "auctioneer",
+        "whereFound": "/products (Auctioneer category)",
+        "notes": "Company: Cooley. Under Hello Melo contractor company"
+      },
+      "gift": {
+        "contactPerson": "",
+        "email": "",
+        "phone": "",
+        "postalAddress": "",
+        "giftNotes": "",
+        "lastGiftDate": "",
+        "lastGiftWhat": ""
+      }
+    },
+    {
+      "id": "c42",
+      "name": "Michael Garofolo",
+      "category": "Auctioneer",
+      "whatTheyDo": "Auctioneer",
       "offices": "",
       "status": "",
       "usedIn": "Products (Auctioneer category)",
       "notes": "Under Hello Melo contractor company",
       "source": {
-        "name": "Cooley / Bensons Auctions / Scerri Auctions / Andrew Cooley / Michael Garofolo / Stu Benson / Chris Scerri / Narz Sayed",
-        "whatTheyDo": "Auctioneers",
-        "category": "other",
+        "name": "Michael Garofolo",
+        "whatTheyDo": "Auctioneer",
+        "category": "auctioneer",
         "whereFound": "/products (Auctioneer category)",
         "notes": "Under Hello Melo contractor company"
       },
@@ -873,20 +458,72 @@
       }
     },
     {
-      "id": "c34",
-      "name": "The Inspection Nest",
-      "category": "Other",
-      "whatTheyDo": "Building & pest, strata",
+      "id": "c43",
+      "name": "Stu Benson",
+      "category": "Auctioneer",
+      "whatTheyDo": "Auctioneer",
       "offices": "",
       "status": "",
-      "usedIn": "Services List, Products",
-      "notes": "Services provider",
+      "usedIn": "Products (Auctioneer category)",
+      "notes": "Company: Bensons Auctions. Under Hello Melo contractor company",
       "source": {
-        "name": "The Inspection Nest",
-        "whatTheyDo": "Building & pest, strata",
-        "category": "other",
-        "whereFound": "/services-list; /products",
-        "notes": "Services provider"
+        "name": "Stu Benson",
+        "whatTheyDo": "Auctioneer",
+        "category": "auctioneer",
+        "whereFound": "/products (Auctioneer category)",
+        "notes": "Company: Bensons Auctions. Under Hello Melo contractor company"
+      },
+      "gift": {
+        "contactPerson": "",
+        "email": "",
+        "phone": "",
+        "postalAddress": "",
+        "giftNotes": "",
+        "lastGiftDate": "",
+        "lastGiftWhat": ""
+      }
+    },
+    {
+      "id": "c44",
+      "name": "Chris Scerri",
+      "category": "Auctioneer",
+      "whatTheyDo": "Auctioneer",
+      "offices": "",
+      "status": "",
+      "usedIn": "Products (Auctioneer category)",
+      "notes": "Company: Scerri Auctions. Under Hello Melo contractor company",
+      "source": {
+        "name": "Chris Scerri",
+        "whatTheyDo": "Auctioneer",
+        "category": "auctioneer",
+        "whereFound": "/products (Auctioneer category)",
+        "notes": "Company: Scerri Auctions. Under Hello Melo contractor company"
+      },
+      "gift": {
+        "contactPerson": "",
+        "email": "",
+        "phone": "",
+        "postalAddress": "",
+        "giftNotes": "",
+        "lastGiftDate": "",
+        "lastGiftWhat": ""
+      }
+    },
+    {
+      "id": "c45",
+      "name": "Narz Sayed",
+      "category": "Auctioneer",
+      "whatTheyDo": "Auctioneer",
+      "offices": "",
+      "status": "",
+      "usedIn": "Products (Auctioneer category)",
+      "notes": "Under Hello Melo contractor company",
+      "source": {
+        "name": "Narz Sayed",
+        "whatTheyDo": "Auctioneer",
+        "category": "auctioneer",
+        "whereFound": "/products (Auctioneer category)",
+        "notes": "Under Hello Melo contractor company"
       },
       "gift": {
         "contactPerson": "",
@@ -925,34 +562,8 @@
       }
     },
     {
-      "id": "c36",
-      "name": "Open2view Installation / Removals",
-      "category": "Signboards",
-      "whatTheyDo": "Signboard installation/removal contractor (user under Open2view)",
-      "offices": "",
-      "status": "",
-      "usedIn": "Contractors (user list, company N/A)",
-      "notes": "Related to inactive Open2view, Rick Palmer contractor company",
-      "source": {
-        "name": "Open2view Installation / Removals",
-        "whatTheyDo": "Signboard installation/removal contractor (user under Open2view)",
-        "category": "signboards",
-        "whereFound": "/contractors (user list, company N/A)",
-        "notes": "Related to inactive \"Open2view – Rick Palmer\" contractor company"
-      },
-      "gift": {
-        "contactPerson": "",
-        "email": "",
-        "phone": "",
-        "postalAddress": "",
-        "giftNotes": "",
-        "lastGiftDate": "",
-        "lastGiftWhat": ""
-      }
-    },
-    {
       "id": "c37",
-      "name": "mAccount / PayID deposit account (provider not named)",
+      "name": "PayID deposit account (provider not named)",
       "category": "Other",
       "whatTheyDo": "Deposit and PayID virtual accounts and trust settlement (BSB based pay to details). The underlying payments provider is not named",
       "offices": "3 agencies (not named)",
@@ -960,7 +571,7 @@
       "usedIn": "Deposits (Payments and PayIDs)",
       "notes": "No Stripe or other provider name shown. $9.5M settled to trust",
       "source": {
-        "name": "mAccount / PayID deposit account (provider not named)",
+        "name": "PayID deposit account (provider not named)",
         "whatTheyDo": "Deposit/PayID virtual accounts and trust settlement (BSB-based pay-to details); the underlying payments provider is not named",
         "category": "other",
         "whereFound": "/deposit (Payments / PayIDs)",
